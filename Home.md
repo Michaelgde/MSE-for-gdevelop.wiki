@@ -18,7 +18,7 @@ This guide will help you make your own plugins for MSE (Music Sheet Editor). Thi
   - [Integrating JavaScript Libraries](#integrating-javascript-libraries)
   - [Post and Receive Messages](#post-and-receive-messages)
   - [Custom Sound Effects](#custom-sound-effects)
-- [Object Names](#object-names) *(coming soon)*
+- [Object Names](#object-names)
 
 ---
 
@@ -323,3 +323,14 @@ function playSound(soundName) {
 ```
 
 Now trigger `playSound()` and pass your sound name in for it play the sound effect.
+
+
+### Object Names
+
+Here you can find the names to access the commonly used object names like the playhead, node etc.
+
+music_Container = this is the playhead
+![img](https://github.com/user-attachments/assets/f73a7c36-18da-4e00-8fae-6d7d1bd6771d)
+
+
+play_node = this is the node
