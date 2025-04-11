@@ -191,3 +191,22 @@ Integrating libraries is an easy task because we can just do `<script stc="https
 > NOTE: If your library relies on multiple files to function then unfortunately you wont be able to run your library offline!
 
 Now after you have the JavaScript source code of the library, convert it into the base64 format by either using [CyberChef](https://gchq.github.io/CyberChef/) or [Base64 Guru](https://base64.guru/converter/encode). If both doesn't work, then try searching for a JavaScript to Base64 converter online.
+
+```js
+const CodeBase64 = "<your base64 encoded string>"
+const decodedCode = atob(CodeBase64);
+const CodeBlob = new Blob([decodedCode], {
+  type: "application/javascript",
+});
+const CodeBlobUrl = URL.createObjectURL(CodeBlob);
+```
+
+This is the example code that you should have in your plugin script. 
+
+Now load the library by loading the blob in the html.
+
+```html
+    <script src="${CodeBlobUrl}"></script>
+```
+
+This will load the library if everything went right.
