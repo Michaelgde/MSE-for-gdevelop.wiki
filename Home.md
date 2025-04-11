@@ -329,8 +329,8 @@ Now trigger `playSound()` and pass your sound name in for it play the sound effe
 
 Here you can find the names to access the commonly used object names like the playhead, node etc.
 
-music_Container = this is the playhead
-![img](https://github.com/user-attachments/assets/f73a7c36-18da-4e00-8fae-6d7d1bd6771d)
+**music_container** = this is the playhead
+<img src="https://github.com/user-attachments/assets/f73a7c36-18da-4e00-8fae-6d7d1bd6771d" width="400"/>
 
 
-play_node = this is the node
+**play_node** = this is the node
