@@ -216,6 +216,61 @@ This will load the library if everything went right.
 
 ### Post and Receive Messages
 
-Sometimes you might need to send messages from the iframe to the main script or vise versa. 
+Sometimes you might need to send messages from the iframe to the main script or vice versa.
 
-You might need to do this when you want to send data that can only be obtained from the iframe or main script and to make it accessible to the other one.
+You might need to do this when you want to send data that can only be obtained from the iframe or main script and make it accessible to the other.
+
+#### Posting Messages from the Iframe to the Main Script
+
+You can use the `window.parent.postMessage()` method to send a message from the iframe to the parent document:
+
+```js
+// Inside iframe script
+window.parent.postMessage({ myData: "hello from iframe" }, "*");
+```
+
+This sends a plain JavaScript object as a message to the parent window.
+
+#### Receiving Messages in the Main Script
+
+In your main script, add an event listener for the `message` event:
+
+```js
+window.addEventListener("message", (event) => {
+  // Optional: validate the origin
+  // if (event.origin !== "https://your-plugin-domain.com") return;
+
+  console.log("Message from iframe:", event.data);
+  // Do something with event.data
+});
+```
+
+#### Posting Messages from the Main Script to the Iframe
+
+To send messages to a specific iframe, you need a reference to its `contentWindow`:
+
+```js
+const pluginIframe = document.getElementById("plugin-iframe");
+pluginIframe.contentWindow.postMessage("hello from main script", "*");
+```
+
+#### Receiving Messages in the Iframe
+
+Inside the iframe, listen for incoming messages like this:
+
+```js
+window.addEventListener("message", (event) => {
+  console.log("Message from parent:", event.data);
+  // Do something with event.data
+});
+```
+
+### Notes
+
+- The `postMessage()` method is part of the standard JavaScript `Window` API.
+- You can send any data that can be safely cloned (e.g., strings, numbers, objects, arrays).
+- For security, it's a good idea to validate the origin of incoming messages.
+- The second argument to `postMessage()` should usually be the expected origin (like `"https://example.com"`) instead of `"*"`, especially in production environments.
+
+By using `postMessage`, you can enable communication between isolated iframe environments and the parent script using only vanilla JavaScript.
+
