@@ -70,7 +70,7 @@ or maybe even a hybrid of both the categories but, you only have to know the abo
 
 ### Background Plugin
 
-Let's start off with the **Background Plugin** since its the easier one to implement. It only runs in the background and performs a specific task when the conditions are met. 
+Let's start off with the **Background Plugin** since it's the easier one to implement. It only runs in the background and performs a specific task when the conditions are met. 
 
 Here is an example of a background plugin made by **Michael**:
 
@@ -88,7 +88,7 @@ runtimeScene.getObjects('music_container').forEach(obj=>{if(gdjs.RuntimeObject.c
 
 **Let's understand this code piece by piece**
 
-The code is wrapped in a `triggers once` so that it wont execute repeatedly in a loop
+The code is wrapped in a `triggers once` so that it won't execute repeatedly in a loop
 > Note: GDevelop executes the code in a loop so if we want something to only trigger once, wrap it in a `trigger once` as shown in the example.
 
 So after making sure that it only executes once, we create a text input at the `x position: 415`, and `y position: 34`.
@@ -100,7 +100,7 @@ runtimeScene.getObjects('music_container').forEach(obj=>{if(gdjs.RuntimeObject.c
 }})
 ```
 
-This code first gets all object named `music_container` (the playhead) and then for each number of `music_container` object on the screen, we would check if any of them collides with the `play_node` object (the node), and if it collides then we would change the string value of the text that we created before to the name of the node. 
+This code first gets all objects named `music_container` (the playhead) and then for each `music_container` object on the screen, we would check if any of them collides with the `play_node` object (the node), and if it collides then we would change the string value of the text that we created before to the name of the node. 
 
 If you are wondering what the names of specific objects are, then you can skip over to `[Object Names](#object-names)` to find it out
 
@@ -151,7 +151,7 @@ document.addEventListener("keydown", function (event) {
 
       This also works, you can use this if you dont want to use srcdoc.
 
-      IF YOU NEEDS TO SAVE SOMETHING TO LOCALSTORAGE OR OTHER SAVING SYSTEMS, THEN USE SCRDOC
+      IF YOU NEED TO SAVE SOMETHING TO LOCALSTORAGE OR OTHER SAVING SYSTEMS, THEN USE SCRDOC
       IF YOU NEED TO POST/RECEIVE MESSAGES BETWEEN PARENT (THE MAIN DOCUMENT) AND THE CHILD (THE IFRAME)
       */
     }
@@ -159,7 +159,7 @@ document.addEventListener("keydown", function (event) {
 });
 ```
 
-This example opens up a menu when we press `ctrl+shift+s`. If you press it, nothing will appear other than the iframe since the html is just bare bones and has no element or style.
+This example opens up a menu when we press `ctrl+shift+s`. If you press it, nothing will appear other than the iframe since the HTML is just bare bones and has no elements or style.
 
 ```js
       iframe.style.width = "340px"; // add your own width
@@ -174,3 +174,4 @@ This example opens up a menu when we press `ctrl+shift+s`. If you press it, noth
       iframe.style.zIndex = "1000";
 ```
 > These are the default styles that we applied to the iframe while creating it.
+
