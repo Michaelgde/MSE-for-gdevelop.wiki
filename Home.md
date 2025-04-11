@@ -286,3 +286,40 @@ So to play a sound effect you need to utilize base64 here as well.
 
 **You can check out the doc where we discussed about base64 here:**
 - [Integrating JavaScript Libraries](#integrating-javascript-libraries)
+
+**Here is an example plugin made by Byson94 for playing sound effects**
+- [https://github.com/Michaelgde/music-sheet/blob/main/plugins/Node-Soundboard/script.js](https://github.com/Michaelgde/music-sheet/blob/main/plugins/Node-Soundboard/script.js)
+
+To play a sound effect, first you would need an `audio file` like .mp3, .ogg etc. 
+
+Then convert the audio file into base64 as data uri. You can use: **[Base64 Guru Encode Audio](https://base64.guru/converter/encode/audio)** for converting the audio file into base64 as data uri output format.
+
+After you have the base64 data uri format, copy it and go to the script.js of your plugin and create a variable and store the base64 as a string in it. 
+
+**For example:**
+```js
+const soundEffects = {
+   soundefffectname = "data:audio/restofyourbase64data..."
+}
+```
+
+Now we just have to play the sound effect!
+
+So create this function in your code:
+
+```js
+function playSound(soundName) {
+  const sound = soundEffects[soundName]; // soundEffects is the json object and we are searching for the value name that matches soundName argument.
+  if (!sound) {
+    console.warn(`Sound '${soundName}' not found in soundEffects.`);
+    return;
+  }
+
+  const audio = new Audio(sound); // sound will play since its in the data uri format (THE SOUND WONT PLAY IF THE BASE64 IS NOT IN DATA URI FORMAT)
+  audio.play().catch((err) => {
+    console.error("Audio play failed:", err);
+  });
+}
+```
+
+Now trigger `playSound()` and pass your sound name in for it play the sound effect.
