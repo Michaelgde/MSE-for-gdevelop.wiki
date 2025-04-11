@@ -15,7 +15,7 @@ This guide will help you make your own plugins for MSE (Music Sheet Editor). Thi
   - [Background Plugin](#background-plugin)
   - [Menu Based Plugins](#menu-based-plugins)
 - [Advanced Topics](#advanced-topics) *(coming soon)*
-- [FAQ](#faq) *(coming soon)*
+- [Object Names](#object-names) *(coming soon)*
 
 ---
 
@@ -85,5 +85,21 @@ runtimeScene.getObjects('music_container').forEach(obj=>{if(gdjs.RuntimeObject.c
 }})
 ```
 > `see events` plugin source code made by Michael
+
+**Let's understand this code piece by piece**
+
+The code is wrapped in a `triggers once` so that it wont execute repeatedly in a loop
+> Note: GDevelop executes the code in a loop so if we want something to only trigger once, wrap it in a `trigger once` as shown in the example.
+
+So after making sure that it only executes once, we create a text input at the `x position: 415`, and `y position: 34`.
+- This is the text in which we will display the event name of the node.
+
+```js
+runtimeScene.getObjects('music_container').forEach(obj=>{if(gdjs.RuntimeObject.collisionTest(obj,runtimeScene.getObjects('play_node')[0],true)){
+    runtimeScene.getObjects('event_display')[0].setString(obj.getVariables().get('data').getAsString())
+}})
+```
+
+This code first gets all object named `music_container` (the playhead) and then for each number of `music_container` object on the screen, we would check if any of them collides with the `play_node` object (the node)
 
 ### Menu Based Plugins
