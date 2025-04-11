@@ -159,4 +159,18 @@ document.addEventListener("keydown", function (event) {
 });
 ```
 
-This example opens up a menu when we press `ctrl+shift+s`. If you press it, nothing will appear other than the iframe since the html is just bare bones and has no elements nor style.
+This example opens up a menu when we press `ctrl+shift+s`. If you press it, nothing will appear other than the iframe since the html is just bare bones and has no element or style.
+
+```js
+      iframe.style.width = "340px"; // add your own width
+      iframe.style.height = "280px"; // add your own height
+      iframe.style.border = "2px solid #8A2BE2"; // style, you can choose your own
+      iframe.style.borderRadius = "10px";
+      iframe.style.position = "fixed";
+      iframe.style.top = "50%";
+      iframe.style.left = "50%";
+      iframe.style.transform = "translate(-50%, -50%)";
+      iframe.style.background = "#2D1B5A"; // style, you can choose your own
+      iframe.style.zIndex = "1000";
+```
+> These are the default styles that we applied to the iframe while creating it.
