@@ -58,3 +58,5 @@ When you're making a plugin, it usually falls into one of these two categories:
 
 - **Background Plugin**  
   These plugins run silently in the background and perform tasks automatically, like analyzing the chart or modifying data behind the scenes.
+
+or maybe even a hybrid of both the categories but, you only have to know the above ones because both requires different approaches with the menu based plugin being the most hardest compared to the background based plugin.
