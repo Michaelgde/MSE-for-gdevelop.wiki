@@ -112,8 +112,6 @@ But we can make a menu by tricking GDJS into loading an `[iframe](https://www.w3
 Here is a simple example:
 
 ```
-window.customNodeColors = window.customNodeColors || {};
-
 document.addEventListener("keydown", function (event) {
   if (event.ctrlKey && event.shiftKey && event.key.toLowerCase() === "s") { // add a custom keybind so that you can open your menu
     if (!document.getElementById("add-your-own-unqie-iframe-id")) {
@@ -160,3 +158,5 @@ document.addEventListener("keydown", function (event) {
   }
 });
 ```
+
+This example opens up a menu when we press `ctrl+shift+s`. If you press it, nothing will appear other than the iframe since the html is just bare bones and has no elements nor style.
