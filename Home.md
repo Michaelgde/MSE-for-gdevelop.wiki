@@ -272,5 +272,4 @@ window.addEventListener("message", (event) => {
 - For security, it's a good idea to validate the origin of incoming messages.
 - The second argument to `postMessage()` should usually be the expected origin (like `"https://example.com"`) instead of `"*"`, especially in production environments.
 
-By using `postMessage`, you can enable communication between isolated iframe environments and the parent script using only vanilla JavaScript.
-
+By using `postMessage`, you can enable communication between isolated iframe environments and the parent script using GDJS.
