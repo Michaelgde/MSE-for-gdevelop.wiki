@@ -331,7 +331,7 @@ Here you can find the names to access the commonly used object names like the pl
 
 **music_container** = this is the playhead
 
-<img src="https://github.com/user-attachments/assets/f73a7c36-18da-4e00-8fae-6d7d1bd6771d" width="90" height="80"/>
+<img src="https://github.com/user-attachments/assets/f73a7c36-18da-4e00-8fae-6d7d1bd6771d" width="50" height="80"/>
 
 
 **play_node** = this is the node
