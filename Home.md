@@ -190,7 +190,7 @@ Integrating libraries is an easy task because we can just do `<script stc="https
 
 > NOTE: If your library relies on multiple files to function then unfortunately you wont be able to run your library offline!
 
-Now after you have the JavaScript source code of the library, convert it into the base64 format by either using [CyberChef](https://gchq.github.io/CyberChef/) or [Base64 Guru](https://base64.guru/converter/encode). If both doesn't work, then try searching for a JavaScript to Base64 converter online.
+Now after you have the JavaScript source code of the library, convert it into the [base64](https://en.wikipedia.org/wiki/Base64) format by either using [CyberChef](https://gchq.github.io/CyberChef/) or [Base64 Guru](https://base64.guru/converter/encode). If both doesn't work, then try searching for a JavaScript to Base64 converter online.
 
 ```js
 const CodeBase64 = "<your base64 encoded string>"
