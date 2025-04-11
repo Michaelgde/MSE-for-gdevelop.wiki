@@ -25,4 +25,7 @@ my-plugin/
 2. Add the required files (`script.js`, `README.md` and `info.txt`).
 3. Open your app, and open a project. Navigate to the 3 vertical dots on the top-right of the screen and click it and then click script. Copy-paste your script.js code into script textarea and close it. Now your plugin should be loaded into the tool.
 
+
+![loadplugins](https://github.com/user-attachments/assets/4ea65542-e3a2-46f2-b560-cd8bfa98d501)
+
 ---
