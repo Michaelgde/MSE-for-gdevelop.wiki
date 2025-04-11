@@ -14,7 +14,8 @@ This guide will help you make your own plugins for MSE (Music Sheet Editor). Thi
   - [Types of Plugins](#types-of-plugins)
   - [Background Plugin](#background-plugin)
   - [Menu Based Plugins](#menu-based-plugins)
-- [Advanced Topics](#advanced-topics) *(coming soon)*
+- [Advanced Topics](#advanced-topics)
+  - [Integrating JavaScript Libraries](#integrating-javascript-libraries)
 - [Object Names](#object-names) *(coming soon)*
 
 ---
@@ -175,3 +176,18 @@ This example opens up a menu when we press `ctrl+shift+s`. If you press it, noth
 ```
 > These are the default styles that we applied to the iframe while creating it.
 
+## Advanced Topics
+
+The basics of creating a plugin is not always helpful in more complex plugin's so, the advanced topics will help you the most in making a complex plugin.
+
+### Integrating JavaScript Libraries 
+
+Sometimes you might not always be able to do complex functionalities on your own, so you would reside to using `JavaScript Libraries`.
+
+Integrating libraries is an easy task because we can just do `<script stc="https://cdn.deliveringsite/library.min.js"></script>` and start using the library! But it requires internet connection. **MSE (Music Sheet Editor)** is an offline software and user's might not always be connected to the internet, so if you want to make your plugin offline, you can try to convert the library source code into a `base64 data uri format` and then integrate it into your project. This can be a bit hard for some people so let's understand on how to access the library faster and offline!
+
+- First of all download the javascript file of the library. It should be in the `.js` file extension.
+
+> NOTE: If your library relies on multiple files to function then unfortunately you wont be able to run your library offline!
+
+Now after you have the JavaScript source code of the library, convert it into the base64 format by either using [CyberChef](https://gchq.github.io/CyberChef/) or [Base64 Guru](https://base64.guru/converter/encode). If both doesn't work, then try searching for a JavaScript to Base64 converter online.
