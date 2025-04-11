@@ -50,7 +50,7 @@ While writing your first plugin, you gotta make sure that you know **GDJS (GDeve
 **Check out the GDJS docs here:** 
 - [https://docs.gdevelop.io/GDJS%20Runtime%20Documentation/modules/gdjs.html](https://docs.gdevelop.io/GDJS%20Runtime%20Documentation/modules/gdjs.html)
 
-Even if you don't know much about the API, you should at least grasp the basics of **JavaScript**.
+Even if you don't know much about the API, you should at least grasp the basics of **JavaScript**, *HTML* and *CSS*.
 
 ---
 
@@ -100,6 +100,63 @@ runtimeScene.getObjects('music_container').forEach(obj=>{if(gdjs.RuntimeObject.c
 }})
 ```
 
-This code first gets all object named `music_container` (the playhead) and then for each number of `music_container` object on the screen, we would check if any of them collides with the `play_node` object (the node)
+This code first gets all object named `music_container` (the playhead) and then for each number of `music_container` object on the screen, we would check if any of them collides with the `play_node` object (the node), and if it collides then we would change the string value of the text that we created before to the name of the node. 
+
+If you are wondering what the names of specific objects are, then you can skip over to `[Object Names](#object-names)` to find it out
 
 ### Menu Based Plugins
+This is the more complex part. GDJS doesn't directly support creating sprites or objects in the screen other than texts and other minor things.
+
+But we can make a menu by tricking GDJS into loading an `[iframe](https://www.w3schools.com/TAGS/tag_iframe.asp)` with HTML5 code by injecting HTML code into an iframe.
+
+Here is a simple example:
+
+```
+window.customNodeColors = window.customNodeColors || {};
+
+document.addEventListener("keydown", function (event) {
+  if (event.ctrlKey && event.shiftKey && event.key.toLowerCase() === "s") { // add a custom keybind so that you can open your menu
+    if (!document.getElementById("add-your-own-unqie-iframe-id")) {
+      const iframe = document.createElement("iframe");
+      iframe.id = "add-your-own-unqie-iframe-id";
+      iframe.style.width = "340px"; // add your own width
+      iframe.style.height = "280px"; // add your own height
+      iframe.style.border = "2px solid #8A2BE2"; // style, you can choose your own
+      iframe.style.borderRadius = "10px";
+      iframe.style.position = "fixed";
+      iframe.style.top = "50%";
+      iframe.style.left = "50%";
+      iframe.style.transform = "translate(-50%, -50%)";
+      iframe.style.background = "#2D1B5A"; // style, you can choose your own
+      iframe.style.zIndex = "1000";
+      document.body.appendChild(iframe);
+
+      iframe.srcdoc = `
+                <html>
+                <head>
+                    <title>Example</title>
+                </head>
+                <style>
+                   /* css style */
+                </style>
+                <body>
+                    <script>
+                       // your script
+                    </script>
+                </body>
+                </html>
+          `;
+      /* const iframeHtml = `` // IF USING THIS PASTE THE HTML IN HERE.
+
+      const blob = new Blob([iframeHtml], { type: "text/html" });
+      iframe.src = URL.createObjectURL(blob); 
+
+      This also works, you can use this if you dont want to use srcdoc.
+
+      IF YOU NEEDS TO SAVE SOMETHING TO LOCALSTORAGE OR OTHER SAVING SYSTEMS, THEN USE SCRDOC
+      IF YOU NEED TO POST/RECEIVE MESSAGES BETWEEN PARENT (THE MAIN DOCUMENT) AND THE CHILD (THE IFRAME)
+      */
+    }
+  }
+});
+```
