@@ -17,6 +17,7 @@ This guide will help you make your own plugins for MSE (Music Sheet Editor). Thi
 - [Advanced Topics](#advanced-topics)
   - [Integrating JavaScript Libraries](#integrating-javascript-libraries)
   - [Post and Receive Messages](#post-and-receive-messages)
+  - [Custom Sound Effects](#custom-sound-effects)
 - [Object Names](#object-names) *(coming soon)*
 
 ---
@@ -273,3 +274,15 @@ window.addEventListener("message", (event) => {
 - The second argument to `postMessage()` should usually be the expected origin (like `"https://example.com"`) instead of `"*"`, especially in production environments.
 
 By using `postMessage`, you can enable communication between isolated iframe environments and the parent script using GDJS.
+
+
+### Custom Sound Effects
+
+Sometimes you might need to be able to play sound effects in your plugin since **MSE (Music Sheet Editor)** is about music and rythm.
+
+Playing sound effects is not as straightforward as playing a sound in JavaScript since you don't have access to the root folder where sound and musics are located. Moreover you cant change the soundtrack of any audio in the root as well.
+
+So to play a sound effect you need to utilize base64 here as well.
+
+**You can check out the doc where we discussed about base64 here:**
+- [Integrating JavaScript Libraries](#integrating-javascript-libraries)
