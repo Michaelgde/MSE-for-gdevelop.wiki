@@ -16,6 +16,7 @@ This guide will help you make your own plugins for MSE (Music Sheet Editor). Thi
   - [Menu Based Plugins](#menu-based-plugins)
 - [Advanced Topics](#advanced-topics)
   - [Integrating JavaScript Libraries](#integrating-javascript-libraries)
+  - [Post and Receive Messages](#post-and-receive-messages)
 - [Object Names](#object-names) *(coming soon)*
 
 ---
@@ -212,3 +213,9 @@ Now load the library by loading the blob in the html.
 ```
 
 This will load the library if everything went right.
+
+### Post and Receive Messages
+
+Sometimes you might need to send messages from the iframe to the main script or vise versa. 
+
+You might need to do this when you want to send data that can only be obtained from the iframe or main script and to make it accessible to the other one.
