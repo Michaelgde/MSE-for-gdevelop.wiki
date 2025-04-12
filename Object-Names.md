@@ -71,7 +71,7 @@ Here you can find the names to access the commonly used object names like the pl
 
 **Visual Reference:**
 
-[menu](https://github.com/user-attachments/assets/61bd2c0b-9064-48b5-8367-575b287f8809)
+![menu](https://github.com/user-attachments/assets/61bd2c0b-9064-48b5-8367-575b287f8809)
 
 ## settings_ic
 **Description:** [The settings button](https://github.com/user-attachments/assets/2d672e88-d48f-46e7-8700-64acfd827515)
