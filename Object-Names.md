@@ -52,7 +52,7 @@ Here you can find the names to access the commonly used object names like the pl
 
 **Visual Reference:**
 
-![7](https://github.com/user-attachments/assets/d43cfec2-46f0-48bd-9120-88529f170ad2)
+<img src="https://github.com/user-attachments/assets/d43cfec2-46f0-48bd-9120-88529f170ad2" width="50" height="50"/>
 
 ## save
 **Description:** [The save button](https://github.com/user-attachments/assets/9b5c71cd-743f-4876-ae59-4718ec0f4600)
@@ -61,7 +61,7 @@ Here you can find the names to access the commonly used object names like the pl
 
 **Visual Reference:**
 
-![save_ic4](https://github.com/user-attachments/assets/9b5c71cd-743f-4876-ae59-4718ec0f4600)
+<img src="https://github.com/user-attachments/assets/9b5c71cd-743f-4876-ae59-4718ec0f4600" width="50" height="50"/>
 
 ## menu
 **Description:** [The menu button](https://github.com/user-attachments/assets/61bd2c0b-9064-48b5-8367-575b287f8809)
@@ -71,7 +71,7 @@ Here you can find the names to access the commonly used object names like the pl
 
 **Visual Reference:**
 
-![menu4](https://github.com/user-attachments/assets/61bd2c0b-9064-48b5-8367-575b287f8809)
+<img src="https://github.com/user-attachments/assets/61bd2c0b-9064-48b5-8367-575b287f8809" width="50" height="50"/>
 
 ## settings_ic
 **Description:** [The settings button](https://github.com/user-attachments/assets/2d672e88-d48f-46e7-8700-64acfd827515)
@@ -81,7 +81,7 @@ Here you can find the names to access the commonly used object names like the pl
 
 **Visual Reference:**
 
-![menu2](https://github.com/user-attachments/assets/2d672e88-d48f-46e7-8700-64acfd827515)
+<img src="https://github.com/user-attachments/assets/2d672e88-d48f-46e7-8700-64acfd827515" width="50" height="50"/>
 
 ## logo
 **Description:** [The MSE logo](https://github.com/user-attachments/assets/fba75a23-d697-403e-a1c7-6687081de603)
