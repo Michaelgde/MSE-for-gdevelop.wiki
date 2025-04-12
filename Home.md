@@ -18,7 +18,7 @@ This guide will help you make your own plugins for MSE (Music Sheet Editor). Thi
   - [Integrating JavaScript Libraries](#integrating-javascript-libraries)
   - [Custom Sound Effects](#custom-sound-effects)
   - [Post and Receive Messages](#post-and-receive-messages)
-- [Object Names](#object-names)
+- [Object Names](https://github.com/Michaelgde/music-sheet/wiki/Object-Names)
 
 ---
 
@@ -108,7 +108,7 @@ runtimeScene.getObjects('music_container').forEach(obj=>{if(gdjs.RuntimeObject.c
 
 This code first gets all objects named `music_container` (the playhead) and then for each `music_container` object on the screen, we would check if any of them collides with the `play_node` object (the node), and if it collides then we would change the string value of the text that we created before to the name of the node. 
 
-If you are wondering what the names of specific objects are, then you can skip over to **[Object Names](#object-names)** to find it out
+If you are wondering what the names of specific objects are, then you can skip over to **[Object Names](https://github.com/Michaelgde/music-sheet/wiki/Object-Names)** to find it out
 
 ### Menu Based Plugins
 This is the more complex part. GDJS doesn't directly support creating sprites or objects in the screen other than texts and other minor things.
