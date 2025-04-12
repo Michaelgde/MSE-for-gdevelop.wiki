@@ -15,6 +15,7 @@ This guide will help you make your own plugins for MSE (Music Sheet Editor). Thi
   - [Background-Based Plugin](#background-based-plugin)
   - [Menu Based Plugins](#menu-based-plugins)
 - [Advanced Topics](#advanced-topics)
+  - [Important Concepts](#important-concepts)
   - [Integrating JavaScript Libraries](#integrating-javascript-libraries)
   - [Custom Sound Effects](#custom-sound-effects)
   - [Post and Receive Messages](#post-and-receive-messages)
@@ -185,6 +186,21 @@ This example opens up a menu when we press `ctrl+shift+s`. If you press it, noth
 
 The basics of creating a plugin is not always helpful in more complex plugin's so, the advanced topics will help you the most in making a complex plugin.
 
+## Important Concepts
+
+When developing more advanced plugins for MSE (Music Sheet Editor), understanding the following key concepts will greatly help you:
+
+- **Base64 Encoding/Decoding**
+    - Key concept in loading external data
+- **DOM Manipulation**
+    - Important in creating `User Interface`
+- **PostMessage Communication**
+    - Important concept when you have to transfer data between iframe and main script.
+- **Resource Management and Memory Optimization**
+    - Crucial for a plugin to preserver stability
+
+---
+
 ### Integrating JavaScript Libraries 
 
 Sometimes you might not always be able to do complex functionalities on your own, so you would reside to using `JavaScript Libraries`.
@@ -215,6 +231,8 @@ Now load the library by loading the blob in the html.
 ```
 
 This will load the library if everything went right.
+
+---
 
 ### Custom Sound Effects
 
