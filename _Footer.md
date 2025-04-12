@@ -1,1 +1,1 @@
-Last updated 11/3/2025
+MSE (Music Sheet Editor)
