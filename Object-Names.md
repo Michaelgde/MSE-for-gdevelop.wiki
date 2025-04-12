@@ -1,5 +1,20 @@
 Here you can find the names to access the commonly used object names like the playhead, node etc.
 
+## Table of Contents
+- [music_container](#music-container)
+- [play_node](#play-node)
+- [coder](#code)
+- [home](#home)
+- [save](#save)
+- [menu](#menu)
+- [settings_ic](#settings-ic)
+- [logo](#logo)
+- [play](#play)
+- [fast_backward](#fast-backward)
+- [fast_forward](#fast-forward)
+- [stop](#stop)
+- [gear](#gear)
+
 ## music_container
 **Description:** [The playhead in your project](https://github.com/user-attachments/assets/f73a7c36-18da-4e00-8fae-6d7d1bd6771d)
 
