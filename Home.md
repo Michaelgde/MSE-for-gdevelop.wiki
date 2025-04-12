@@ -288,7 +288,7 @@ Sometimes you might need to send messages from the iframe to the main script or 
 
 You might need to do this when you want to send data that can only be obtained from the iframe or main script and make it accessible to the other.
 
-#### Posting Messages from the Iframe to the Main Script
+**Posting Messages from the Iframe to the Main Script**
 
 You can use the `window.parent.postMessage()` method to send a message from the iframe to the parent document:
 
@@ -299,7 +299,7 @@ window.parent.postMessage({ myData: "hello from iframe" }, "*");
 
 This sends a plain JavaScript object as a message to the parent window.
 
-#### Receiving Messages in the Main Script
+**Receiving Messages in the Main Script**
 
 In your main script, add an event listener for the `message` event:
 
@@ -322,7 +322,7 @@ const pluginIframe = document.getElementById("plugin-iframe");
 pluginIframe.contentWindow.postMessage("hello from main script", "*");
 ```
 
-#### Receiving Messages in the Iframe
+**Receiving Messages in the Iframe**
 
 Inside the iframe, listen for incoming messages like this:
 
