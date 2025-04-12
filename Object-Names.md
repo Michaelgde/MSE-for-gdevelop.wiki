@@ -129,10 +129,11 @@ Here you can find the names to access the commonly used object names like the pl
 ![stop](https://github.com/user-attachments/assets/8030c1eb-fcce-45bf-a455-605dfd3edd23)
 
 ## gear
-**Description:** [The timestamp slider](https://github.com/user-attachments/assets/fba75a23-d697-403e-a1c7-6687081de603)
+**Description:** [The timestamp slider](https://github.com/user-attachments/assets/a8f9df42-6d7a-4d8d-91c5-5e81be19e753)
 
 
-**Usage Example:** Used to mark specific points or events along the timeline, such as where an action occurs in your game.
+**Usage Example:** Used to change the current timestamp.
 
 **Visual Reference:**
 
+![gear](https://github.com/user-attachments/assets/a8f9df42-6d7a-4d8d-91c5-5e81be19e753)
