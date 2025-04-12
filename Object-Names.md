@@ -21,12 +21,14 @@ Here you can find the names to access the commonly used object names like the pl
 <img src="https://github.com/user-attachments/assets/fba75a23-d697-403e-a1c7-6687081de603" width="50" height="80"/>
 
 ## coder
-**Description:** [The script editor](https://github.com/user-attachments/assets/fba75a23-d697-403e-a1c7-6687081de603)
+**Description:** [The script editor](https://github.com/user-attachments/assets/5fe56d2f-e0c1-4bbe-a9e0-e6a7f1e6eba4)
 
-
-**Usage Example:** Used to mark specific points or events along the timeline, such as where an action occurs in your game.
+**Usage Example:** Used to add custom scripts to improve MSE functionalities. 
 
 **Visual Reference:**
+
+![coder](https://github.com/user-attachments/assets/5fe56d2f-e0c1-4bbe-a9e0-e6a7f1e6eba4)
+
 
 ## home
 **Description:** [The home button](https://github.com/user-attachments/assets/fba75a23-d697-403e-a1c7-6687081de603)
