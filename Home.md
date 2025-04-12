@@ -333,10 +333,7 @@ window.addEventListener("message", (event) => {
 });
 ```
 
-### Notes
-
-- The `postMessage()` method is part of the standard JavaScript `Window` API.
-- You can send any data that can be safely cloned (e.g., strings, numbers, objects, arrays).
+- You can send any data that can be safely cloned (e.g., strings, numbers, objects, arrays) using this method.
 - For security, it's a good idea to validate the origin of incoming messages.
 - The second argument to `postMessage()` should usually be the expected origin (like `"https://example.com"`) instead of `"*"`, especially in production environments.
 
