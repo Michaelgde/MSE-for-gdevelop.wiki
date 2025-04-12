@@ -12,7 +12,7 @@ This guide will help you make your own plugins for MSE (Music Sheet Editor). Thi
 - [Getting Started](#getting-started)
 - [Writing Your First Plugin](#writing-your-first-plugin)
   - [Types of Plugins](#types-of-plugins)
-  - [Background Plugin](#background-plugin)
+  - [Background-Based Plugin](#background-based-plugin)
   - [Menu Based Plugins](#menu-based-plugins)
 - [Advanced Topics](#advanced-topics)
   - [Integrating JavaScript Libraries](#integrating-javascript-libraries)
@@ -55,7 +55,7 @@ While writing your first plugin, you gotta make sure that you know **GDJS (GDeve
 **Check out the GDJS docs here:** 
 - [https://docs.gdevelop.io/GDJS%20Runtime%20Documentation/modules/gdjs.html](https://docs.gdevelop.io/GDJS%20Runtime%20Documentation/modules/gdjs.html)
 
-Even if you don't know much about the API, you should at least grasp the basics of **JavaScript**, *HTML* and *CSS*.
+Even if you don't know much about the API, you should at least grasp the basics of **JavaScript**, **HTML** and **CSS**.
 
 ---
 
@@ -66,14 +66,15 @@ When you're making a plugin, it usually falls into one of these two categories:
 - **Menu-Based Plugin**  
   Plugins that show up in the interface (like buttons or tools) and perform tasks when the user interacts with them.
 
-- **Background Plugin**  
+- **Background-Based Plugin**  
   These plugins run silently in the background and perform tasks automatically, like analyzing the chart or modifying data behind the scenes.
 
-or maybe even a hybrid of both the categories but, you only have to know the above ones because both requires different approaches with the menu based plugin being the most hardest compared to the background based plugin.
+You can also combine both approaches to make a hybrid plugin that uses interface elements while also doing background processing.
+However, it’s helpful to first understand each type separately, since they require different implementations, and the menu-based plugins are typically more complex to build.
 
 --- 
 
-### Background Plugin
+### Background Based Plugin
 
 Let's start off with the **Background Plugin** since it's the easier one to implement. It only runs in the background and performs a specific task when the conditions are met. 
 
