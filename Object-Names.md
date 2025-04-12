@@ -31,44 +31,42 @@ Here you can find the names to access the commonly used object names like the pl
 
 
 ## home
-**Description:** [The home button](https://github.com/user-attachments/assets/fba75a23-d697-403e-a1c7-6687081de603)
+**Description:** [The home button](https://github.com/user-attachments/assets/d43cfec2-46f0-48bd-9120-88529f170ad2)
 
-
-**Usage Example:** Used to mark specific points or events along the timeline, such as where an action occurs in your game.
+**Usage Example:** Used to go back to the home screen.
 
 **Visual Reference:**
+
+![7](https://github.com/user-attachments/assets/d43cfec2-46f0-48bd-9120-88529f170ad2)
 
 ## save
-**Description:** [The save button](https://github.com/user-attachments/assets/fba75a23-d697-403e-a1c7-6687081de603)
+**Description:** [The save button](https://github.com/user-attachments/assets/9b5c71cd-743f-4876-ae59-4718ec0f4600)
 
-
-**Usage Example:** Used to mark specific points or events along the timeline, such as where an action occurs in your game.
+**Usage Example:** Used to save your project.
 
 **Visual Reference:**
+
+![save_ic4](https://github.com/user-attachments/assets/9b5c71cd-743f-4876-ae59-4718ec0f4600)
 
 ## menu
-**Description:** [The menu button](https://github.com/user-attachments/assets/fba75a23-d697-403e-a1c7-6687081de603)
+**Description:** [The menu button](https://github.com/user-attachments/assets/61bd2c0b-9064-48b5-8367-575b287f8809)
 
 
-**Usage Example:** Used to mark specific points or events along the timeline, such as where an action occurs in your game.
+**Usage Example:** Used to access the menu.
 
 **Visual Reference:**
+
+![menu4](https://github.com/user-attachments/assets/61bd2c0b-9064-48b5-8367-575b287f8809)
 
 ## settings_ic
-**Description:** [The settings button](https://github.com/user-attachments/assets/fba75a23-d697-403e-a1c7-6687081de603)
+**Description:** [The settings button](https://github.com/user-attachments/assets/2d672e88-d48f-46e7-8700-64acfd827515)
 
 
-**Usage Example:** Used to mark specific points or events along the timeline, such as where an action occurs in your game.
-
-**Visual Reference:**
-
-## speaker
-**Description:** [The speaker icon](https://github.com/user-attachments/assets/fba75a23-d697-403e-a1c7-6687081de603)
-
-
-**Usage Example:** Used to mark specific points or events along the timeline, such as where an action occurs in your game.
+**Usage Example:** Used to access the settings.
 
 **Visual Reference:**
+
+![menu2](https://github.com/user-attachments/assets/2d672e88-d48f-46e7-8700-64acfd827515)
 
 ## logo
 **Description:** [The MSE logo](https://github.com/user-attachments/assets/fba75a23-d697-403e-a1c7-6687081de603)
@@ -79,12 +77,15 @@ Here you can find the names to access the commonly used object names like the pl
 **Visual Reference:**
 
 ## play
-**Description:** [The play button](https://github.com/user-attachments/assets/fba75a23-d697-403e-a1c7-6687081de603)
+**Description:** [The play button](https://github.com/user-attachments/assets/aeeb438f-3b32-42eb-a2d5-4dc50fe7685f)
 
 
-**Usage Example:** Used to mark specific points or events along the timeline, such as where an action occurs in your game.
+**Usage Example:** Used to play/pause the audio.
 
 **Visual Reference:**
+
+![pause3](https://github.com/user-attachments/assets/aeeb438f-3b32-42eb-a2d5-4dc50fe7685f)
+
 
 ## fast_backward
 **Description:** [The rewind button](https://github.com/user-attachments/assets/fba75a23-d697-403e-a1c7-6687081de603)
@@ -103,12 +104,14 @@ Here you can find the names to access the commonly used object names like the pl
 **Visual Reference:**
 
 ## stop
-**Description:** [The stop button](https://github.com/user-attachments/assets/fba75a23-d697-403e-a1c7-6687081de603)
+**Description:** [The stop button](https://github.com/user-attachments/assets/8030c1eb-fcce-45bf-a455-605dfd3edd23)
 
 
-**Usage Example:** Used to mark specific points or events along the timeline, such as where an action occurs in your game.
+**Usage Example:** Used to stop the audio.
 
 **Visual Reference:**
+
+![stop](https://github.com/user-attachments/assets/8030c1eb-fcce-45bf-a455-605dfd3edd23)
 
 ## gear
 **Description:** [The timestamp slider](https://github.com/user-attachments/assets/fba75a23-d697-403e-a1c7-6687081de603)
