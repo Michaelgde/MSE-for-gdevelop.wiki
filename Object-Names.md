@@ -108,23 +108,27 @@ Here you can find the names to access the commonly used object names like the pl
 **Description:** [The rewind button](https://github.com/user-attachments/assets/fba75a23-d697-403e-a1c7-6687081de603)
 
 
-**Usage Example:** Used to mark specific points or events along the timeline, such as where an action occurs in your game.
-
+**Usage Example:** Used to rewind the audio.
 **Visual Reference:**
+
+![image](https://github.com/user-attachments/assets/d8579216-1ba3-4a41-ae6d-cebacf86a4ec)
 
 ## fast_forward
-**Description:** [The fast forward button](https://github.com/user-attachments/assets/fba75a23-d697-403e-a1c7-6687081de603)
+**Description:** [The fast forward button](https://github.com/user-attachments/assets/698b87ea-59f7-43d6-99c1-57c2ae12cd53)
 
-
-**Usage Example:** Used to mark specific points or events along the timeline, such as where an action occurs in your game.
+**Usage Example:** Used to skip forward in the audio.
 
 **Visual Reference:**
+
+![fast2](https://github.com/user-attachments/assets/698b87ea-59f7-43d6-99c1-57c2ae12cd53)
 
 ## stop
 **Description:** [The stop button](https://github.com/user-attachments/assets/8030c1eb-fcce-45bf-a455-605dfd3edd23)
 
 
 **Usage Example:** Used to stop the audio.
+
+
 
 **Visual Reference:**
 
