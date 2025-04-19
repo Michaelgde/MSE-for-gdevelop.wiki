@@ -37,7 +37,8 @@ my-plugin/
 
 ```
 
-To know how to customize `settings.json` to your requirements, check out: [https://github.com/Michaelgde/MSE-for-gdevelop/wiki/Plugin-Settings](https://github.com/Michaelgde/MSE-for-gdevelop/wiki/Plugin-Settings)
+To know how to customize `settings.json` for your requirements, check out: [https://github.com/Michaelgde/MSE-for-gdevelop/wiki/Plugin-Settings](https://github.com/Michaelgde/MSE-for-gdevelop/wiki/Plugin-Settings)
+
 ---
 
 ## Getting Started
