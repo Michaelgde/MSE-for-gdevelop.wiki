@@ -31,7 +31,8 @@ Each plugin should follow this folder structure:
 my-plugin/
 ├── script.js         # Main plugin logic
 ├── README.md         # The readme file of your plugin
-├── settings.json     # Custom plugin settings (coming soon)
+├── settings.json     # Custom plugin settings
+├── LICENSE           # The license of you plugin. If you use external libraries then you **must** have a license that comply to it's license.
 └── info.txt          # This file should contain the version of your plugin usually in a format like `{"version":1.0}`
 
 ```
