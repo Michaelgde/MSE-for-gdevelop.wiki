@@ -71,4 +71,6 @@ if (getSetting("your-plugin-name", "enableFeature")) {
 
 That's it! This is how you implement custom settings for your plugin in MSE!
 
-By the way, if you want a visual way to generate your custom settings, then check this tool out: [Settings JSON Generator](https://michaelgde.github.io/MSE-for-gdevelop/tools/plugin-setting-generator.html)
+By the way, if you want a visual way to generate your custom settings, then check this tool out: 
+
+[Settings JSON Generator](https://michaelgde.github.io/MSE-for-gdevelop/tools/plugin-setting-generator.html)
