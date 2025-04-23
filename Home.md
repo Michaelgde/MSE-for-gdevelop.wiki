@@ -392,5 +392,3 @@ You can update an objects texture using gdjs by modifying the texture via a data
 - `image.src = base64DataURI;`  
   Sets the image source to a base64-encoded data URI, which starts loading the image in memory.  
   This is what actually triggers the image to begin loading. Once it's done, the `onload` event will fire, allowing you to use the image to create a texture.
-
-By using `postMessage`, you can enable communication between isolated iframe environments and the parent script using GDJS.
