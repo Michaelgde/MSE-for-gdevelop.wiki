@@ -52,6 +52,8 @@ To know how to customize `settings.json` for your requirements, check out: [http
 
 ![loadplugins](https://github.com/user-attachments/assets/4ea65542-e3a2-46f2-b560-cd8bfa98d501)
 
+> NOTE: Most of the things done in this documentation can be easily implemented by using [this MSE (Music Sheet Editor) plugin.](https://github.com/Michaelgde/MSE-for-gdevelop/blob/main/plugins/SimpleModding/README.md)
+
 ---
 
 ## Writing Your First Plugin
