@@ -19,6 +19,7 @@ This guide will help you make your own plugins for MSE (Music Sheet Editor). Thi
   - [Integrating JavaScript Libraries](#integrating-javascript-libraries)
   - [Custom Sound Effects](#custom-sound-effects)
   - [Post and Receive Messages](#post-and-receive-messages)
+  - [Updating an Object Texture](#updating-an-object-texture)
 - [Object Names](https://github.com/Michaelgde/music-sheet/wiki/Object-Names)
 
 ---
@@ -340,5 +341,56 @@ window.addEventListener("message", (event) => {
 - You can send any data that can be safely cloned (e.g., strings, numbers, objects, arrays) using this method.
 - For security, it's a good idea to validate the origin of incoming messages.
 - The second argument to `postMessage()` should usually be the expected origin (like `"https://example.com"`) instead of `"*"`, especially in production environments.
+
+### Updating an Object Texture
+
+You can update an objects texture using gdjs by modifying the texture via a data uri.
+
+```js
+    const base64DataURI = "data:image/restofyourbase64data..."
+    const image = new Image();
+    image.onload = () => {
+      const texture = new PIXI.Texture(new PIXI.BaseTexture(image));
+
+      const objects = runtimeScene.getObjects("thespritename")
+
+      objects.forEach((sprite) => {
+        const width = sprite.getWidth();
+        const height = sprite.getHeight();
+        const zOrder = sprite.getZOrder();
+
+        sprite.getRendererObject().texture = texture;
+
+        sprite.setWidth(width);
+        sprite.setHeight(height);
+        sprite.setZOrder(zOrder);
+      });
+    };
+    image.onerror = (e) => {
+      console.error("Failed to load texture:", e);
+    };
+    image.src = base64DataURI;
+```
+**How it works**:
+- `const image = new Image();`  
+  Creates a new in-memory HTML image element. It's used to load the base64-encoded image data.
+
+- `image.src = base64DataURI;`  
+  Starts loading the image from a base64 string. This is asynchronous.
+
+- `image.onload = () => { ... }`  
+  Once the image is fully loaded, the following code runs.
+
+- `const texture = new PIXI.Texture(new PIXI.BaseTexture(image));`  
+  After the image is loaded, it’s turned into a PIXI `BaseTexture`, which holds the raw image data.
+  That base texture is wrapped in a `Texture`, which can be applied to a sprite.
+
+- `sprite.getRendererObject().texture = texture;`  
+  Replaces the sprite’s current texture with the new one you just created.
+  This causes the sprite to visually update and show your base64 image.
+
+- `image.src = base64DataURI;`  
+  Sets the image source to a base64-encoded data URI, which starts loading the image in memory.  
+  This is what actually triggers the image to begin loading. Once it's done, the `onload` event will fire, allowing you to use the image to create a texture.
 
 By using `postMessage`, you can enable communication between isolated iframe environments and the parent script using GDJS.
