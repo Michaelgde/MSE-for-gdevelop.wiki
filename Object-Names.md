@@ -4,6 +4,8 @@ Sometimes when making a plugin, you might have wanted to know what was the name 
 
 ---
 
+You can follow the instructions below to load the blank version of MSE in GDevelop!
+
 **Download:** [mse-object-names.zip](https://github.com/user-attachments/files/19871504/empty-mse.zip)  
 (This is a GDevelop project.)
 
